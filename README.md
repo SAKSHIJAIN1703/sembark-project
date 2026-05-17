@@ -6,6 +6,9 @@ A responsive e-commerce product application built using React, TypeScript, Tailw
 
 # Features Implemented
 
+## Cypress
+- Setup cypress for basic page testing
+
 ## Product Listing Page
 
 - Fetch products from API
