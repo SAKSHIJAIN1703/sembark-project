@@ -19,7 +19,7 @@ const FilterSidebar = ({
         Categories
       </h3>
 
-      {categories.map((category) => (
+      {categories?.map((category) => (
         <label
           key={category.id}
           className="flex items-center gap-[8px]"
